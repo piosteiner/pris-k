@@ -1,3 +1,12 @@
+// Hinweis-Banner auf allen Seiten. Sobald die neue Website online ist: diesen Block löschen.
+const siteHeader = document.querySelector(".site-header");
+if (siteHeader) {
+  const banner = document.createElement("div");
+  banner.className = "site-banner";
+  banner.textContent = "Die neue Website ist im Aufbau. Dies ist eine vorläufige Version.";
+  siteHeader.prepend(banner);
+}
+
 // Mobile Navigation
 const toggle = document.querySelector(".nav-toggle");
 const nav = document.querySelector(".nav");
