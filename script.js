@@ -11,6 +11,15 @@ if (toggle && nav) {
   });
 }
 
+// Das Video oben auf der Startseite: steht still, wenn das Gerät weniger Bewegung wünscht
+const heroVideo = document.querySelector("video.hero-media");
+if (heroVideo) {
+  const calm = matchMedia("(prefers-reduced-motion: reduce)");
+  const apply = () => { if (calm.matches) heroVideo.pause(); else heroVideo.play().catch(() => {}); };
+  apply();
+  calm.addEventListener("change", apply);
+}
+
 // Heutigen Tag in den Öffnungszeiten hervorheben
 const today = new Date().getDay(); // 0 = Sonntag
 document.querySelectorAll(".hours tr[data-day]").forEach((row) => {
