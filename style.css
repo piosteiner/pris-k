@@ -144,6 +144,8 @@ p { margin: 0 0 1em; }
 .portrait { aspect-ratio: 3 / 4; object-fit: cover; max-width: 380px; }
 .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .duo img { aspect-ratio: 3 / 2; object-fit: cover; }
+/* the video below the workshop (where the Wix site had it): framed, muted, looping */
+.atelier-video { display: block; width: 100%; max-width: 860px; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin: clamp(40px, 6vw, 72px) auto 0; background: #3a332b; border: 8px solid var(--bg); box-shadow: 0 1px 0 var(--line), 0 12px 32px rgba(0, 0, 0, .16); }
 @media (max-width: 760px) { .split { grid-template-columns: 1fr; } .portrait { max-width: 100%; } }
 
 /* ---------- Galerie ---------- */

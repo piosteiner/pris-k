@@ -11,11 +11,11 @@ if (toggle && nav) {
   });
 }
 
-// Das Video oben auf der Startseite: steht still, wenn das Gerät weniger Bewegung wünscht
-const heroVideo = document.querySelector("video.hero-media");
-if (heroVideo) {
+// Das Video auf der Startseite (unter der Werkstatt): steht still, wenn das Gerät weniger Bewegung wünscht
+const atelierVideo = document.querySelector("video.atelier-video");
+if (atelierVideo) {
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
-  const apply = () => { if (calm.matches) heroVideo.pause(); else heroVideo.play().catch(() => {}); };
+  const apply = () => { if (calm.matches) atelierVideo.pause(); else atelierVideo.play().catch(() => {}); };
   apply();
   calm.addEventListener("change", apply);
 }
